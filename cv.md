@@ -31,6 +31,3 @@
 #### Контакты для связи:
 <st153255@student.spbu.ru>
 <saveliy.kiryanov.08@mail.ru>
-
-
-[C:\Users\f1rez\op\OPnew\amcp-cv\photo_2026-10-04_20-27-46.jpg]: C:\Users\f1rez\op\OPnew\amcp-cv\photo_2026-10-04_20-27-46.jpg
